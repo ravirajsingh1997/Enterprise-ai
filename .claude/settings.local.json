@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Remove-Item -Recurse -Force -Confirm:$false \"enterprise-decision-intelligence\")",
+      "Skill(run)",
+      "Skill(run:*)",
+      "PowerShell(winget install --id OpenJS.NodeJS.LTS -e --accept-package-agreements --accept-source-agreements)"
+    ]
+  }
+}

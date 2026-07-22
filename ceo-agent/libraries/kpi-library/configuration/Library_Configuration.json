@@ -1,0 +1,82 @@
+[
+  {
+    "Category Name": "Financial Health",
+    "Folder Path": "kpi-library/financial-health/",
+    "KPI ID Prefix": "FIN_",
+    "Number of KPIs": 16,
+    "Primary Update Frequency": "Monthly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Growth",
+    "Folder Path": "kpi-library/growth/",
+    "KPI ID Prefix": "GRO_",
+    "Number of KPIs": 10,
+    "Primary Update Frequency": "Monthly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Profitability",
+    "Folder Path": "kpi-library/profitability/",
+    "KPI ID Prefix": "PROF_",
+    "Number of KPIs": 8,
+    "Primary Update Frequency": "Monthly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Market Performance",
+    "Folder Path": "kpi-library/market-performance/",
+    "KPI ID Prefix": "MKT_",
+    "Number of KPIs": 8,
+    "Primary Update Frequency": "Monthly / Quarterly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Customer Success",
+    "Folder Path": "kpi-library/customer-success/",
+    "KPI ID Prefix": "CS_",
+    "Number of KPIs": 6,
+    "Primary Update Frequency": "Monthly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Operational Excellence",
+    "Folder Path": "kpi-library/operational-excellence/",
+    "KPI ID Prefix": "OPS_",
+    "Number of KPIs": 7,
+    "Primary Update Frequency": "Weekly / Monthly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Strategic Execution",
+    "Folder Path": "kpi-library/strategic-execution/",
+    "KPI ID Prefix": "SE_",
+    "Number of KPIs": 7,
+    "Primary Update Frequency": "Monthly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Investment & Capital",
+    "Folder Path": "kpi-library/investment-capital/",
+    "KPI ID Prefix": "INV_",
+    "Number of KPIs": 7,
+    "Primary Update Frequency": "Quarterly / At Project Milestones",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Innovation & Digital",
+    "Folder Path": "kpi-library/innovation-digital/",
+    "KPI ID Prefix": "INN_",
+    "Number of KPIs": 6,
+    "Primary Update Frequency": "Annual",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  },
+  {
+    "Category Name": "Sustainability (ESG)",
+    "Folder Path": "kpi-library/sustainability-esg/",
+    "KPI ID Prefix": "ESG_",
+    "Number of KPIs": 6,
+    "Primary Update Frequency": "Monthly",
+    "Color Theme": "Navy #1F3864 / Gold #B7862C"
+  }
+]

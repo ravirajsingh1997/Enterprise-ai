@@ -1,0 +1,674 @@
+[
+  {
+    "Benchmark ID": "BMK-MFG-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-MFG-GRW-001",
+    "KPI Name": "Revenue Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-MFG-FIN-001",
+    "KPI Name": "Cash Conversion Cycle",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-MFG-OPS-001",
+    "KPI Name": "Throughput",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-MFG-SC-001",
+    "KPI Name": "Supplier OTIF",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-MFG-CUS-001",
+    "KPI Name": "Customer Revenue",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-MFG-INV-001",
+    "KPI Name": "ROIC",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-MFG-ENTRSK-001",
+    "KPI Name": "Risk Exposure",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-GRW-001",
+    "KPI Name": "Same-Store Sales Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-FIN-001",
+    "KPI Name": "Cash Conversion Cycle",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-OPS-001",
+    "KPI Name": "Sales per Square Foot",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-INR-001",
+    "KPI Name": "Aged Inventory %",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-CUS-001",
+    "KPI Name": "Conversion Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-INV-001",
+    "KPI Name": "New Store Payback Period",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-RET-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-GRW-001",
+    "KPI Name": "Revenue Growth by Product",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-FIN-001",
+    "KPI Name": "R&D Capitalization Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-OPS-001",
+    "KPI Name": "Pipeline Value by Phase",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-REG-001",
+    "KPI Name": "Regulatory Approval Timeline Variance",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-CUS-001",
+    "KPI Name": "Prescriber Adoption Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-INV-001",
+    "KPI Name": "R&D Portfolio ROI",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-PHM-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-GRW-001",
+    "KPI Name": "Patient Volume Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-FIN-001",
+    "KPI Name": "Days in Accounts Receivable",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-OPS-001",
+    "KPI Name": "Bed Occupancy Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-QUA-001",
+    "KPI Name": "Readmission Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-CUS-001",
+    "KPI Name": "Patient Satisfaction Score",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-INV-001",
+    "KPI Name": "Capital Equipment ROI",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-HLC-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-GRW-001",
+    "KPI Name": "ARR Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-FIN-001",
+    "KPI Name": "Cash Runway",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-OPS-001",
+    "KPI Name": "Net Revenue Retention",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-PLR-001",
+    "KPI Name": "Top-10 Customer Revenue Concentration",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-CUS-001",
+    "KPI Name": "Net Revenue Retention",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-INV-001",
+    "KPI Name": "CAC Payback Period",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-SAS-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-PROF-001",
+    "KPI Name": "Net Interest Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-GRW-001",
+    "KPI Name": "Loan Book Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-FIN-001",
+    "KPI Name": "Capital Adequacy Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-OPS-001",
+    "KPI Name": "Net Interest Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-CAR-001",
+    "KPI Name": "Capital Adequacy Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-CUS-001",
+    "KPI Name": "Customer Attrition Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-INV-001",
+    "KPI Name": "Return on Risk-Weighted Assets",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-BNK-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-PROF-001",
+    "KPI Name": "Underwriting Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-GRW-001",
+    "KPI Name": "Gross Written Premium Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-FIN-001",
+    "KPI Name": "Solvency Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-OPS-001",
+    "KPI Name": "Loss Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-CLR-001",
+    "KPI Name": "Reserve Adequacy Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-CUS-001",
+    "KPI Name": "Policyholder Retention Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-INV-001",
+    "KPI Name": "Return on Embedded Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-INS-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-GRW-001",
+    "KPI Name": "Load Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-FIN-001",
+    "KPI Name": "Capex-to-Revenue Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-OPS-001",
+    "KPI Name": "Asset Availability Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-ESG-001",
+    "KPI Name": "Regulatory Rate Case Outcome Variance",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-CUS-001",
+    "KPI Name": "Customer Outage Minutes",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-INV-001",
+    "KPI Name": "Capex ROI",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-ENU-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-GRW-001",
+    "KPI Name": "Backlog Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-FIN-001",
+    "KPI Name": "Days Sales Outstanding (Progress Billing)",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-OPS-001",
+    "KPI Name": "Project Margin Variance (Budget vs. Actual)",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-CER-001",
+    "KPI Name": "Liquidated Damages Exposure",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-CUS-001",
+    "KPI Name": "On-Time Delivery Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-INV-001",
+    "KPI Name": "Equipment Fleet ROI",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-CNE-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-GRW-001",
+    "KPI Name": "Volume Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-FIN-001",
+    "KPI Name": "Cash Conversion Cycle",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-OPS-001",
+    "KPI Name": "Market Share by Channel",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-SCR-001",
+    "KPI Name": "Commodity Hedge Coverage (%)",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-CUS-001",
+    "KPI Name": "Distribution/ACV (%)",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-INV-001",
+    "KPI Name": "New Product Launch ROI",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-FMC-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-GRW-001",
+    "KPI Name": "Volume Growth (Shipments/Tonnage)",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-FIN-001",
+    "KPI Name": "Days Sales Outstanding",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-OPS-001",
+    "KPI Name": "Fleet Utilization Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-CDR-001",
+    "KPI Name": "On-Time Delivery Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-CUS-001",
+    "KPI Name": "On-Time Delivery Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-INV-001",
+    "KPI Name": "Fleet Investment ROI",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-LOG-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-PROF-001",
+    "KPI Name": "EBITDA Margin",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-GRW-001",
+    "KPI Name": "Subscriber Growth",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-FIN-001",
+    "KPI Name": "Capex-to-Revenue Ratio",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-OPS-001",
+    "KPI Name": "Network Availability/Uptime",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-CRR-001",
+    "KPI Name": "Churn Rate by Segment",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-CUS-001",
+    "KPI Name": "Churn Rate",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-INV-001",
+    "KPI Name": "Network Capex ROI",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "KPI Library"
+  },
+  {
+    "Benchmark ID": "BMK-TEL-ENTRSK-001",
+    "KPI Name": "Aggregate Risk Exposure Value",
+    "KPI Role": "Primary",
+    "Required / Optional": "Required",
+    "Source Library": "Industry Playbook Library"
+  }
+]

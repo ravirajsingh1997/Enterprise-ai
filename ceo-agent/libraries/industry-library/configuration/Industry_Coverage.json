@@ -1,0 +1,182 @@
+[
+  {
+    "industry": "Banking & Financial Services",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-BNK-PROF-001", "IPL-BNK-GRW-001", "IPL-BNK-WC-001", "IPL-BNK-CRN-001", "IPL-BNK-CAR-001", "IPL-BNK-CUS-001", "IPL-BNK-INV-001", "IPL-BNK-RSK-001"]
+  },
+  {
+    "industry": "Construction & Engineering",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-CNE-PROF-001", "IPL-CNE-GRW-001", "IPL-CNE-WC-001", "IPL-CNE-PMS-001", "IPL-CNE-CER-001", "IPL-CNE-CUS-001", "IPL-CNE-INV-001", "IPL-CNE-RSK-001"]
+  },
+  {
+    "industry": "Consumer Goods / FMCG",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-FMC-PROF-001", "IPL-FMC-GRW-001", "IPL-FMC-WC-001", "IPL-FMC-BCP-001", "IPL-FMC-SCR-001", "IPL-FMC-CUS-001", "IPL-FMC-INV-001", "IPL-FMC-RSK-001"]
+  },
+  {
+    "industry": "Energy & Utilities",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-ENU-PROF-001", "IPL-ENU-GRW-001", "IPL-ENU-WC-001", "IPL-ENU-APR-001", "IPL-ENU-ESG-001", "IPL-ENU-CUS-001", "IPL-ENU-INV-001", "IPL-ENU-RSK-001"]
+  },
+  {
+    "industry": "Healthcare",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-HLC-PROF-001", "IPL-HLC-GRW-001", "IPL-HLC-WC-001", "IPL-HLC-CAP-001", "IPL-HLC-QUA-001", "IPL-HLC-CUS-001", "IPL-HLC-INV-001", "IPL-HLC-RSK-001"]
+  },
+  {
+    "industry": "Insurance",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-INS-PROF-001", "IPL-INS-GRW-001", "IPL-INS-WC-001", "IPL-INS-UWR-001", "IPL-INS-CLR-001", "IPL-INS-CUS-001", "IPL-INS-INV-001", "IPL-INS-RSK-001"]
+  },
+  {
+    "industry": "Logistics & Transportation",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-LOG-PROF-001", "IPL-LOG-GRW-001", "IPL-LOG-WC-001", "IPL-LOG-FRE-001", "IPL-LOG-CDR-001", "IPL-LOG-CUS-001", "IPL-LOG-INV-001", "IPL-LOG-RSK-001"]
+  },
+  {
+    "industry": "Manufacturing",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-MFG-PROF-001", "IPL-MFG-GRW-001", "IPL-MFG-WC-001", "IPL-MFG-OPS-001", "IPL-MFG-SC-001", "IPL-MFG-CUS-001", "IPL-MFG-INV-001", "IPL-MFG-RSK-001"]
+  },
+  {
+    "industry": "Pharma & Life Sciences",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-PHM-PROF-001", "IPL-PHM-GRW-001", "IPL-PHM-WC-001", "IPL-PHM-PIP-001", "IPL-PHM-REG-001", "IPL-PHM-CUS-001", "IPL-PHM-INV-001", "IPL-PHM-RSK-001"]
+  },
+  {
+    "industry": "Retail & E-commerce",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-RET-PROF-001", "IPL-RET-GRW-001", "IPL-RET-WC-001", "IPL-RET-OPS-001", "IPL-RET-INR-001", "IPL-RET-CUS-001", "IPL-RET-INV-001", "IPL-RET-RSK-001"]
+  },
+  {
+    "industry": "Technology & SaaS",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-SAS-PROF-001", "IPL-SAS-GRW-001", "IPL-SAS-WC-001", "IPL-SAS-RET-001", "IPL-SAS-PLR-001", "IPL-SAS-CUS-001", "IPL-SAS-INV-001", "IPL-SAS-RSK-001"]
+  },
+  {
+    "industry": "Telecommunications",
+    "totalPlaybooks": 8,
+    "activePlaybooks": 8,
+    "businessCategories": [
+      { "category": "Customer Success", "playbookCount": 1 },
+      { "category": "Financial Health", "playbookCount": 1 },
+      { "category": "Growth", "playbookCount": 1 },
+      { "category": "Investment & Capital", "playbookCount": 1 },
+      { "category": "Operational Excellence", "playbookCount": 1 },
+      { "category": "Profitability", "playbookCount": 1 },
+      { "category": "Risk & Governance", "playbookCount": 2 }
+    ],
+    "playbookIds": ["IPL-TEL-PROF-001", "IPL-TEL-GRW-001", "IPL-TEL-WC-001", "IPL-TEL-NPC-001", "IPL-TEL-CRR-001", "IPL-TEL-CUS-001", "IPL-TEL-INV-001", "IPL-TEL-RSK-001"]
+  }
+]

@@ -1,0 +1,4797 @@
+[
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Gross Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "COGS",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "OPEX",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Raw Material Cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Energy Cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Direct Labor Cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Scrap Rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Production Yield",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-PROF-001",
+    "kpiName": "Capacity Utilization",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "Revenue Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "Volume Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "Market Share",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "Order Intake",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "Backlog",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "Capacity Utilization",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "On-Time Delivery",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-GRW-001",
+    "kpiName": "Product Mix",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "Cash Conversion Cycle",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "Inventory Days",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "DSO",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "DPO",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "Raw Material Inventory",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "WIP",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "Finished Goods Inventory",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "Slow-Moving Inventory",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-WC-001",
+    "kpiName": "Obsolescence",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Throughput",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Unit Cost",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Productivity",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "OEE",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Capacity Utilization",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Downtime",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Cycle Time",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Scrap Rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Yield",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-OPS-001",
+    "kpiName": "Rework",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Supplier OTIF",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Lead Time",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Inventory Days",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Single-Source Materials",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Supplier Concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Purchase Price Variance",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Logistics Lead Time",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-SC-001",
+    "kpiName": "Stockout Rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "Customer Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "Retention",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "On-Time Delivery",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "Order Frequency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "Backlog",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "Fill Rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "OTIF",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "Returns",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-CUS-001",
+    "kpiName": "Complaints",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "ROIC",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "NPV",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "Capacity Utilization",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "Demand Forecast",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "OEE",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "Throughput",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "Backlog",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "Unit Cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-INV-001",
+    "kpiName": "Capex",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Risk Exposure",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Operational Loss",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Supplier Concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Downtime",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Quality Incidents",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Safety Incidents",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Energy Exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-MFG-RSK-001",
+    "kpiName": "Inventory Risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Optional/Diagnostic",
+    "sourceLibrary": "Industry Playbook"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "Gross Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "COGS",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "OPEX",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "Markdown and promotion intensity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "Shrinkage",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "Occupancy cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "Labor cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-PROF-001",
+    "kpiName": "Online vs. store channel mix",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "Same-Store Sales Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "Online Revenue Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "New Store Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "Store expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "Online channel growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "Category expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "Geographic expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-GRW-001",
+    "kpiName": "Marketplace growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-WC-001",
+    "kpiName": "Cash Conversion Cycle",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-WC-001",
+    "kpiName": "Inventory Turnover",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-WC-001",
+    "kpiName": "Days Inventory Outstanding",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-WC-001",
+    "kpiName": "Inventory buildup",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-WC-001",
+    "kpiName": "Markdown-driven write-downs",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-WC-001",
+    "kpiName": "Supplier payment terms",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-WC-001",
+    "kpiName": "Fulfillment cost inflation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Sales per Square Foot",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Online Conversion Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Store Contribution Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Fulfillment Cost per Order",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Store traffic decline",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Online conversion drop",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Fulfillment cost inflation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Cannibalization between channels",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-OPS-001",
+    "kpiName": "Format/location mix",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Aged Inventory %",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Markdown Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Sell-Through Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Channel Conflict Incidents",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Demand forecast error",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Slow-moving SKU concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Promotional over-reliance",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INR-001",
+    "kpiName": "Pricing inconsistency across channels",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Conversion Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Average Order Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Customer Retention Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Net Promoter Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Footfall decline",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Online conversion rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Basket size",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Repeat purchase rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-CUS-001",
+    "kpiName": "Channel mix shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INV-001",
+    "kpiName": "New Store Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-INV-001",
+    "kpiName": "E-commerce Platform ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-INV-001",
+    "kpiName": "Capex per Square Foot",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-INV-001",
+    "kpiName": "New store unit economics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INV-001",
+    "kpiName": "Fulfillment center investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INV-001",
+    "kpiName": "Technology/platform spend",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-INV-001",
+    "kpiName": "Store refresh capex",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-RET-RSK-001",
+    "kpiName": "Inventory obsolescence",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-RSK-001",
+    "kpiName": "Channel cannibalization",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-RSK-001",
+    "kpiName": "Supplier concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-RET-RSK-001",
+    "kpiName": "Data privacy and payment security",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "Gross Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "R&D Expense Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "COGS",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "Price erosion post-patent-expiry",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "Payer/rebate pressure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "Manufacturing yield",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PROF-001",
+    "kpiName": "Product mix shift toward generics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-GRW-001",
+    "kpiName": "Revenue Growth by Product",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-GRW-001",
+    "kpiName": "New Product Revenue Contribution",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-GRW-001",
+    "kpiName": "Market Access Approval Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-GRW-001",
+    "kpiName": "New launch uptake",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-GRW-001",
+    "kpiName": "Label expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-GRW-001",
+    "kpiName": "Geographic market access",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-GRW-001",
+    "kpiName": "Pipeline conversion to revenue",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-WC-001",
+    "kpiName": "R&D Capitalization Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-WC-001",
+    "kpiName": "Cash Runway",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-WC-001",
+    "kpiName": "Free Cash Flow",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-WC-001",
+    "kpiName": "R&D spend intensity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-WC-001",
+    "kpiName": "Milestone/royalty payments",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-WC-001",
+    "kpiName": "Manufacturing capex",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-WC-001",
+    "kpiName": "Working capital tied up in inventory",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PIP-001",
+    "kpiName": "Pipeline Value by Phase",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PIP-001",
+    "kpiName": "Patent Cliff Exposure (% of Revenue)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PIP-001",
+    "kpiName": "Late-Stage Asset Count",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PIP-001",
+    "kpiName": "Phase-transition success rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PIP-001",
+    "kpiName": "Patent expiry timeline",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PIP-001",
+    "kpiName": "Competitive pipeline density",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-PIP-001",
+    "kpiName": "R&D productivity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-REG-001",
+    "kpiName": "Regulatory Approval Timeline Variance",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-REG-001",
+    "kpiName": "Formulary Coverage Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-REG-001",
+    "kpiName": "Compliance Incident Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-REG-001",
+    "kpiName": "Trial data quality",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-REG-001",
+    "kpiName": "Regulatory submission completeness",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-REG-001",
+    "kpiName": "Payer negotiation outcomes",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-REG-001",
+    "kpiName": "Cross-market compliance consistency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-CUS-001",
+    "kpiName": "Prescriber Adoption Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-CUS-001",
+    "kpiName": "Patient Persistence Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-CUS-001",
+    "kpiName": "Payer Coverage Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-CUS-001",
+    "kpiName": "Physician engagement",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-CUS-001",
+    "kpiName": "Patient access programs",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-CUS-001",
+    "kpiName": "Formulary coverage",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-CUS-001",
+    "kpiName": "Real-world evidence generation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-INV-001",
+    "kpiName": "R&D Portfolio ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-INV-001",
+    "kpiName": "Pipeline NPV",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-INV-001",
+    "kpiName": "Manufacturing Capacity Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-INV-001",
+    "kpiName": "Pipeline stage-gate economics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-INV-001",
+    "kpiName": "Manufacturing capacity expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-INV-001",
+    "kpiName": "Licensing/M&A investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-PHM-RSK-001",
+    "kpiName": "Patent cliff exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-RSK-001",
+    "kpiName": "Regulatory/approval delay",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-RSK-001",
+    "kpiName": "Clinical trial failure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-PHM-RSK-001",
+    "kpiName": "Supply chain/API concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "Operating Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "Cost per Case",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "Payer mix shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "Reimbursement rate changes",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "Labor cost inflation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-PROF-001",
+    "kpiName": "Case complexity mix",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-GRW-001",
+    "kpiName": "Patient Volume Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-GRW-001",
+    "kpiName": "Service Line Revenue Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-GRW-001",
+    "kpiName": "Network Referral Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-GRW-001",
+    "kpiName": "Referral network growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-GRW-001",
+    "kpiName": "New service line launches",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-GRW-001",
+    "kpiName": "Payer contract expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-GRW-001",
+    "kpiName": "Geographic catchment growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-WC-001",
+    "kpiName": "Days in Accounts Receivable",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-WC-001",
+    "kpiName": "Denial Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-WC-001",
+    "kpiName": "Cash Collections Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-WC-001",
+    "kpiName": "Claims denial rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-WC-001",
+    "kpiName": "Payer reimbursement delay",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-WC-001",
+    "kpiName": "Charity care and bad debt",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-WC-001",
+    "kpiName": "Capital equipment financing",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "Bed Occupancy Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "Average Length of Stay",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "Staff-to-Patient Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "OR/Equipment Utilization",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "Patient volume decline",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "Length-of-stay variance",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "Staffing mismatch",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CAP-001",
+    "kpiName": "Scheduling/throughput inefficiency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Readmission Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Adverse Event Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Accreditation Finding Count",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Infection Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Clinical protocol adherence",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Staffing adequacy",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Documentation completeness",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-QUA-001",
+    "kpiName": "Facility infection-control practices",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CUS-001",
+    "kpiName": "Patient Satisfaction Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CUS-001",
+    "kpiName": "Readmission Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CUS-001",
+    "kpiName": "Patient Wait Time",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CUS-001",
+    "kpiName": "Appointment access",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CUS-001",
+    "kpiName": "Care coordination",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CUS-001",
+    "kpiName": "Discharge planning",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-CUS-001",
+    "kpiName": "Facility experience",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-INV-001",
+    "kpiName": "Capital Equipment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-INV-001",
+    "kpiName": "New Facility Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-INV-001",
+    "kpiName": "Technology Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-INV-001",
+    "kpiName": "Equipment utilization",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-INV-001",
+    "kpiName": "Facility expansion economics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-INV-001",
+    "kpiName": "Digital health/telemedicine investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-HLC-RSK-001",
+    "kpiName": "Regulatory/accreditation risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-RSK-001",
+    "kpiName": "Malpractice/liability exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-RSK-001",
+    "kpiName": "Payer concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-HLC-RSK-001",
+    "kpiName": "Clinical staffing shortage",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "Gross Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "Cloud Infrastructure Cost Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "Cloud/hosting cost inflation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "Headcount cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "Discounting intensity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PROF-001",
+    "kpiName": "Support/services cost mix",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "ARR Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "New Logo ARR",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "Net New ARR",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "Expansion ARR",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "New customer acquisition",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "Expansion/upsell",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "Win rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "Sales cycle length",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-GRW-001",
+    "kpiName": "Product-led growth conversion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-WC-001",
+    "kpiName": "Cash Runway",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-WC-001",
+    "kpiName": "Burn Multiple",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-WC-001",
+    "kpiName": "Rule-of-40 Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-WC-001",
+    "kpiName": "Burn rate versus growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-WC-001",
+    "kpiName": "Deferred revenue timing",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-WC-001",
+    "kpiName": "Capital efficiency of growth spend",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "Net Revenue Retention",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "Logo Churn Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "CAC Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "Gross Margin per Customer",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "Usage/engagement decline",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "Price realization on renewal",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "Support cost per account",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RET-001",
+    "kpiName": "Sales efficiency by segment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PLR-001",
+    "kpiName": "Top-10 Customer Revenue Concentration",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PLR-001",
+    "kpiName": "Security Incident Count",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PLR-001",
+    "kpiName": "Infrastructure Uptime/SLA Attainment",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PLR-001",
+    "kpiName": "Customer concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PLR-001",
+    "kpiName": "Vendor/cloud-provider dependency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PLR-001",
+    "kpiName": "Security posture",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-PLR-001",
+    "kpiName": "Engineering key-person dependency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-CUS-001",
+    "kpiName": "Net Revenue Retention",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-CUS-001",
+    "kpiName": "Gross Revenue Retention",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-CUS-001",
+    "kpiName": "CAC Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-CUS-001",
+    "kpiName": "Product engagement/usage decline",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-CUS-001",
+    "kpiName": "Support ticket volume",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-CUS-001",
+    "kpiName": "Renewal timing",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-CUS-001",
+    "kpiName": "Onboarding completion rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-INV-001",
+    "kpiName": "CAC Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-INV-001",
+    "kpiName": "LTV-to-CAC Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-INV-001",
+    "kpiName": "R&D ROI by Product Line",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-INV-001",
+    "kpiName": "Sales and marketing efficiency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-INV-001",
+    "kpiName": "Product investment allocation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-INV-001",
+    "kpiName": "Platform/infrastructure investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RSK-001",
+    "kpiName": "Customer concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RSK-001",
+    "kpiName": "Platform/security breach exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RSK-001",
+    "kpiName": "Key-person/engineering dependency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-SAS-RSK-001",
+    "kpiName": "Competitive displacement",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Net Interest Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Return on Equity",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Cost-to-Income Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Fee Income Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Rate environment shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Funding cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Fee income mix",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-PROF-001",
+    "kpiName": "Operating cost efficiency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-GRW-001",
+    "kpiName": "Loan Book Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-GRW-001",
+    "kpiName": "Deposit Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-GRW-001",
+    "kpiName": "Assets Under Management Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-GRW-001",
+    "kpiName": "New account acquisition",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-GRW-001",
+    "kpiName": "Cross-sell rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-GRW-001",
+    "kpiName": "Digital channel adoption",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-GRW-001",
+    "kpiName": "Geographic/segment expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-WC-001",
+    "kpiName": "Capital Adequacy Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-WC-001",
+    "kpiName": "Liquidity Coverage Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-WC-001",
+    "kpiName": "Cost of Funds",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-WC-001",
+    "kpiName": "Capital buffer adequacy",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-WC-001",
+    "kpiName": "Wholesale funding reliance",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-WC-001",
+    "kpiName": "Deposit mix shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-WC-001",
+    "kpiName": "Regulatory capital requirements",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Net Interest Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Non-Performing Loan Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Provision Coverage Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Cost of Risk",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Rate/funding cost mismatch",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Loan mix shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Sector/segment credit deterioration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CRN-001",
+    "kpiName": "Provisioning policy changes",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Capital Adequacy Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Liquidity Coverage Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Regulatory Finding Count",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Concentration Ratio (top exposures)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Risk-weighted asset growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Regulatory requirement changes",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Exposure concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CAR-001",
+    "kpiName": "Conduct/compliance control effectiveness",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CUS-001",
+    "kpiName": "Customer Attrition Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CUS-001",
+    "kpiName": "Cross-Sell Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CUS-001",
+    "kpiName": "Digital Adoption Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CUS-001",
+    "kpiName": "Service experience",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CUS-001",
+    "kpiName": "Digital channel friction",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CUS-001",
+    "kpiName": "Pricing competitiveness",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-CUS-001",
+    "kpiName": "Relationship depth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-INV-001",
+    "kpiName": "Return on Risk-Weighted Assets",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-INV-001",
+    "kpiName": "Technology Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-INV-001",
+    "kpiName": "Branch/Channel Investment Payback",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-INV-001",
+    "kpiName": "Digital transformation investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-INV-001",
+    "kpiName": "Branch network optimization",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-INV-001",
+    "kpiName": "Risk-weighted asset allocation efficiency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-BNK-RSK-001",
+    "kpiName": "Credit concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-RSK-001",
+    "kpiName": "Interest rate risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-RSK-001",
+    "kpiName": "Regulatory/compliance risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-BNK-RSK-001",
+    "kpiName": "Cybersecurity and fraud exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Combined Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Loss Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Expense Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Underwriting Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Claims frequency/severity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Reinsurance cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Expense ratio efficiency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-PROF-001",
+    "kpiName": "Pricing adequacy",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-GRW-001",
+    "kpiName": "Gross Written Premium Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-GRW-001",
+    "kpiName": "Policy Count Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-GRW-001",
+    "kpiName": "Renewal Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-GRW-001",
+    "kpiName": "New business growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-GRW-001",
+    "kpiName": "Cross-sell/bundling",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-GRW-001",
+    "kpiName": "Distribution channel expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-GRW-001",
+    "kpiName": "Renewal retention",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-WC-001",
+    "kpiName": "Solvency Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-WC-001",
+    "kpiName": "Investment Income Yield",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-WC-001",
+    "kpiName": "Reserve Adequacy Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-WC-001",
+    "kpiName": "Investment portfolio yield",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-WC-001",
+    "kpiName": "Reserve development trend",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-WC-001",
+    "kpiName": "Capital buffer relative to risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Loss Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Combined Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Claims Frequency",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Average Claim Severity",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Claims frequency trend",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Severity/inflation trend",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Pricing adequacy versus trend",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-UWR-001",
+    "kpiName": "Adverse selection in a segment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-CLR-001",
+    "kpiName": "Reserve Adequacy Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-CLR-001",
+    "kpiName": "Catastrophe Exposure Concentration",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-CLR-001",
+    "kpiName": "Reinsurance Recoverable Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-CLR-001",
+    "kpiName": "Reserve development trend",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-CLR-001",
+    "kpiName": "Geographic/peril concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-CLR-001",
+    "kpiName": "Reinsurance program structure and counterparty quality",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-CUS-001",
+    "kpiName": "Policyholder Retention Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-CUS-001",
+    "kpiName": "Claims Satisfaction Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-CUS-001",
+    "kpiName": "Net Promoter Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-CUS-001",
+    "kpiName": "Claims-handling experience",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-CUS-001",
+    "kpiName": "Pricing competitiveness at renewal",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-CUS-001",
+    "kpiName": "Digital self-service adoption",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-INV-001",
+    "kpiName": "Return on Embedded Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-INV-001",
+    "kpiName": "Distribution Channel Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-INV-001",
+    "kpiName": "Technology/Claims-Automation ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-INV-001",
+    "kpiName": "Distribution expansion economics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-INV-001",
+    "kpiName": "Claims-automation investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-INV-001",
+    "kpiName": "Actuarial/pricing model investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-INS-RSK-001",
+    "kpiName": "Reserve inadequacy",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-RSK-001",
+    "kpiName": "Catastrophe/concentration exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-RSK-001",
+    "kpiName": "Regulatory capital risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-INS-RSK-001",
+    "kpiName": "Reinsurance counterparty risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "Cost per MWh/Unit",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "Regulated Rate of Return",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "Commodity/fuel cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "Regulatory rate adjustment timing",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "Grid/asset maintenance cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-PROF-001",
+    "kpiName": "Demand volume shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-GRW-001",
+    "kpiName": "Load Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-GRW-001",
+    "kpiName": "Renewable Capacity Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-GRW-001",
+    "kpiName": "New Connections Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-GRW-001",
+    "kpiName": "Demand growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-GRW-001",
+    "kpiName": "Renewable capacity additions",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-GRW-001",
+    "kpiName": "New customer connections",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-GRW-001",
+    "kpiName": "Regulatory rate-base growth",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-WC-001",
+    "kpiName": "Capex-to-Revenue Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-WC-001",
+    "kpiName": "Regulatory Recovery Lag",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-WC-001",
+    "kpiName": "Free Cash Flow",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-WC-001",
+    "kpiName": "Capex intensity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-WC-001",
+    "kpiName": "Regulatory recovery timing",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-WC-001",
+    "kpiName": "Fuel/commodity price volatility",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-WC-001",
+    "kpiName": "Debt-financed capex",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Asset Availability Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Outage Frequency",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Maintenance Cost per Asset",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Mean Time Between Failures",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Asset age/condition",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Maintenance program adequacy",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Weather/environmental exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-APR-001",
+    "kpiName": "Capex deferral",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-ESG-001",
+    "kpiName": "Regulatory Rate Case Outcome Variance",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-ESG-001",
+    "kpiName": "Commodity Price Exposure (Hedged %)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-ESG-001",
+    "kpiName": "Carbon Intensity",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-ESG-001",
+    "kpiName": "Regulatory/political environment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-ESG-001",
+    "kpiName": "Commodity hedge coverage",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-ESG-001",
+    "kpiName": "Carbon/emissions exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-ESG-001",
+    "kpiName": "Stakeholder/investor ESG pressure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-CUS-001",
+    "kpiName": "Customer Outage Minutes",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-CUS-001",
+    "kpiName": "Customer Satisfaction Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-CUS-001",
+    "kpiName": "Billing Accuracy Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-CUS-001",
+    "kpiName": "Reliability performance",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-CUS-001",
+    "kpiName": "Outage response time",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-CUS-001",
+    "kpiName": "Billing/metering accuracy",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-INV-001",
+    "kpiName": "Capex ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-INV-001",
+    "kpiName": "Renewable Project Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-INV-001",
+    "kpiName": "Grid Modernization Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-INV-001",
+    "kpiName": "Renewable capacity investment economics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-INV-001",
+    "kpiName": "Grid modernization capex",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-INV-001",
+    "kpiName": "Asset replacement cycle timing",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-ENU-RSK-001",
+    "kpiName": "Regulatory rate-case risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-RSK-001",
+    "kpiName": "Commodity price volatility",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-RSK-001",
+    "kpiName": "Asset failure/reliability risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-ENU-RSK-001",
+    "kpiName": "ESG/transition risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "Gross Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "Project Margin Variance",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "Cost overrun on active projects",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "Change-order recovery rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "Subcontractor cost inflation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PROF-001",
+    "kpiName": "Fixed-price contract exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-GRW-001",
+    "kpiName": "Backlog Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-GRW-001",
+    "kpiName": "New Contract Awards",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-GRW-001",
+    "kpiName": "Bid Win Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-GRW-001",
+    "kpiName": "New contract wins",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-GRW-001",
+    "kpiName": "Backlog conversion rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-GRW-001",
+    "kpiName": "Geographic/segment expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-GRW-001",
+    "kpiName": "Repeat-client revenue",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-WC-001",
+    "kpiName": "Days Sales Outstanding (Progress Billing)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-WC-001",
+    "kpiName": "Cash Conversion Cycle",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-WC-001",
+    "kpiName": "Working Capital per Project",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-WC-001",
+    "kpiName": "Progress-billing lag",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-WC-001",
+    "kpiName": "Retention withholding",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-WC-001",
+    "kpiName": "Subcontractor payment terms",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-WC-001",
+    "kpiName": "Project-financing cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PMS-001",
+    "kpiName": "Project Margin Variance (Budget vs. Actual)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PMS-001",
+    "kpiName": "Schedule Performance Index",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PMS-001",
+    "kpiName": "Change-Order Recovery Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PMS-001",
+    "kpiName": "Estimating accuracy at bid",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PMS-001",
+    "kpiName": "Subcontractor cost/performance",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PMS-001",
+    "kpiName": "Change-order approval delay",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-PMS-001",
+    "kpiName": "Site productivity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CER-001",
+    "kpiName": "Liquidated Damages Exposure",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CER-001",
+    "kpiName": "Subcontractor Default Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CER-001",
+    "kpiName": "Safety Incident Rate (TRIR)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CER-001",
+    "kpiName": "Contract terms/risk allocation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CER-001",
+    "kpiName": "Subcontractor financial health",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CER-001",
+    "kpiName": "Site safety program adherence",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CER-001",
+    "kpiName": "Claims/dispute frequency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CUS-001",
+    "kpiName": "On-Time Delivery Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CUS-001",
+    "kpiName": "Client Satisfaction Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CUS-001",
+    "kpiName": "Repeat Business Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CUS-001",
+    "kpiName": "Schedule adherence",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CUS-001",
+    "kpiName": "Quality/rework rate",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-CUS-001",
+    "kpiName": "Client communication and change-order management",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-INV-001",
+    "kpiName": "Equipment Fleet ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-INV-001",
+    "kpiName": "Project Bid Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-INV-001",
+    "kpiName": "Technology/BIM Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-INV-001",
+    "kpiName": "Equipment utilization and investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-INV-001",
+    "kpiName": "Bid/proposal cost efficiency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-INV-001",
+    "kpiName": "Digital project-management investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-CNE-RSK-001",
+    "kpiName": "Contract/claims risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-RSK-001",
+    "kpiName": "Subcontractor default risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-RSK-001",
+    "kpiName": "Schedule/liquidated-damages risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-CNE-RSK-001",
+    "kpiName": "Safety/regulatory risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "Gross Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "Trade Spend Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "Commodity/input cost inflation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "Trade promotion intensity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "Private-label competitive pressure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-PROF-001",
+    "kpiName": "Product mix shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-GRW-001",
+    "kpiName": "Volume Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-GRW-001",
+    "kpiName": "Price/Mix Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-GRW-001",
+    "kpiName": "Market Share Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-GRW-001",
+    "kpiName": "Distribution expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-GRW-001",
+    "kpiName": "New product introduction",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-GRW-001",
+    "kpiName": "Price/pack architecture",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-GRW-001",
+    "kpiName": "Channel expansion (e-commerce, discount)",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-WC-001",
+    "kpiName": "Cash Conversion Cycle",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-WC-001",
+    "kpiName": "Trade Receivables Days",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-WC-001",
+    "kpiName": "Inventory Days",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-WC-001",
+    "kpiName": "Trade payment terms",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-WC-001",
+    "kpiName": "Inventory buildup ahead of promotions",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-WC-001",
+    "kpiName": "Commodity hedging position",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Market Share by Channel",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Distribution/ACV (%)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Promotional ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Price Realization",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Distribution gap versus competitors",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Promotional effectiveness decay",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Price-pack architecture misalignment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-BCP-001",
+    "kpiName": "Private-label encroachment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-SCR-001",
+    "kpiName": "Commodity Hedge Coverage (%)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-SCR-001",
+    "kpiName": "Supplier Concentration Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-SCR-001",
+    "kpiName": "Days of Supply on Critical Inputs",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-SCR-001",
+    "kpiName": "Commodity price volatility",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-SCR-001",
+    "kpiName": "Supplier/region concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-SCR-001",
+    "kpiName": "Logistics/transportation disruption risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-CUS-001",
+    "kpiName": "Distribution/ACV (%)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-CUS-001",
+    "kpiName": "Market Share by Channel",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-CUS-001",
+    "kpiName": "Consumer Repeat Purchase Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-CUS-001",
+    "kpiName": "Shelf presence and distribution gaps",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-CUS-001",
+    "kpiName": "Brand health/awareness",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-CUS-001",
+    "kpiName": "Promotional effectiveness",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-CUS-001",
+    "kpiName": "Channel mix shift",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-INV-001",
+    "kpiName": "New Product Launch ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-INV-001",
+    "kpiName": "Marketing Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-INV-001",
+    "kpiName": "Capacity Expansion Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-INV-001",
+    "kpiName": "Innovation/NPD investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-INV-001",
+    "kpiName": "Brand marketing spend allocation",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-INV-001",
+    "kpiName": "Manufacturing capacity investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-FMC-RSK-001",
+    "kpiName": "Commodity price volatility",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-RSK-001",
+    "kpiName": "Private-label/competitive share erosion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-RSK-001",
+    "kpiName": "Supply chain disruption",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-FMC-RSK-001",
+    "kpiName": "Regulatory/labeling risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "Operating Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "Cost per Mile/Shipment",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "Fuel cost volatility",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "Empty-mile/deadhead ratio",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "Labor and driver cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-PROF-001",
+    "kpiName": "Contract versus spot pricing mix",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-GRW-001",
+    "kpiName": "Volume Growth (Shipments/Tonnage)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-GRW-001",
+    "kpiName": "Revenue per Lane",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-GRW-001",
+    "kpiName": "New Contract Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-GRW-001",
+    "kpiName": "New customer contracts",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-GRW-001",
+    "kpiName": "Lane/network expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-GRW-001",
+    "kpiName": "Cross-selling warehousing/value-added services",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-WC-001",
+    "kpiName": "Days Sales Outstanding",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-WC-001",
+    "kpiName": "Fleet Financing Cost",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-WC-001",
+    "kpiName": "Cash Conversion Cycle",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-WC-001",
+    "kpiName": "Customer payment terms",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-WC-001",
+    "kpiName": "Fleet lease/financing structure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-WC-001",
+    "kpiName": "Fuel-surcharge recovery lag",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Fleet Utilization Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Empty-Mile (Deadhead) Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Cost per Mile",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Revenue per Lane",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Route/lane balance",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Backhaul availability",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Fuel efficiency",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-FRE-001",
+    "kpiName": "Driver productivity and turnover",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CDR-001",
+    "kpiName": "On-Time Delivery Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CDR-001",
+    "kpiName": "Capacity Utilization at Peak",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CDR-001",
+    "kpiName": "Top-5 Customer Revenue Concentration",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CDR-001",
+    "kpiName": "Peak-season capacity planning",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CDR-001",
+    "kpiName": "Driver/asset availability",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CDR-001",
+    "kpiName": "Customer concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CDR-001",
+    "kpiName": "Network disruption exposure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CUS-001",
+    "kpiName": "On-Time Delivery Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CUS-001",
+    "kpiName": "Damage/Loss Claim Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CUS-001",
+    "kpiName": "Customer Retention Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CUS-001",
+    "kpiName": "Delivery reliability",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CUS-001",
+    "kpiName": "Claims handling",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-CUS-001",
+    "kpiName": "Capacity availability during peak demand",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-INV-001",
+    "kpiName": "Fleet Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-INV-001",
+    "kpiName": "Warehouse Automation ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-INV-001",
+    "kpiName": "Network Expansion Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-INV-001",
+    "kpiName": "Fleet renewal/expansion economics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-INV-001",
+    "kpiName": "Warehouse automation investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-INV-001",
+    "kpiName": "Network/hub expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-LOG-RSK-001",
+    "kpiName": "Fuel price volatility",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-RSK-001",
+    "kpiName": "Driver/labor shortage",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-RSK-001",
+    "kpiName": "Customer concentration",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-LOG-RSK-001",
+    "kpiName": "Regulatory/safety compliance risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "Revenue",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "EBITDA Margin",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "ARPU",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "Network Operating Cost Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "ARPU erosion from competition",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "Network operating cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "Content/device subsidy cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-PROF-001",
+    "kpiName": "Regulatory pricing pressure",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-GRW-001",
+    "kpiName": "Subscriber Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-GRW-001",
+    "kpiName": "Data Usage Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-GRW-001",
+    "kpiName": "New Service Revenue Growth",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-GRW-001",
+    "kpiName": "Subscriber acquisition",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-GRW-001",
+    "kpiName": "Upsell to higher-tier plans",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-GRW-001",
+    "kpiName": "New service line growth (5G, IoT, enterprise connectivity)",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-WC-001",
+    "kpiName": "Capex-to-Revenue Ratio",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-WC-001",
+    "kpiName": "Free Cash Flow",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-WC-001",
+    "kpiName": "Debt-to-EBITDA",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-WC-001",
+    "kpiName": "Network capex intensity (spectrum, 5G rollout)",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-WC-001",
+    "kpiName": "Device financing/subsidy cost",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-WC-001",
+    "kpiName": "Regulatory fee obligations",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-NPC-001",
+    "kpiName": "Network Availability/Uptime",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-NPC-001",
+    "kpiName": "Data Throughput per Cell Site",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-NPC-001",
+    "kpiName": "Capex Efficiency (Cost per Subscriber Added)",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-NPC-001",
+    "kpiName": "Cell site density and congestion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-NPC-001",
+    "kpiName": "Capex sequencing and prioritization",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-NPC-001",
+    "kpiName": "Backhaul/fiber capacity constraints",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CRR-001",
+    "kpiName": "Churn Rate by Segment",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CRR-001",
+    "kpiName": "Regulatory Proceeding Exposure",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CRR-001",
+    "kpiName": "Spectrum License Renewal Timeline",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CRR-001",
+    "kpiName": "Competitive price/offer intensity",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CRR-001",
+    "kpiName": "Network quality complaints preceding churn",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CRR-001",
+    "kpiName": "Regulatory proceeding outcomes",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CRR-001",
+    "kpiName": "Spectrum renewal terms",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "Churn Rate",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "ARPU",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "Net Promoter Score",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "Customer Lifetime Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "Network quality perception",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "Price competitiveness",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "Customer service experience",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-CUS-001",
+    "kpiName": "Contract/device-upgrade cycle",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-INV-001",
+    "kpiName": "Network Capex ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-INV-001",
+    "kpiName": "5G Rollout Payback Period",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-INV-001",
+    "kpiName": "Spectrum Investment ROI",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-INV-001",
+    "kpiName": "Network modernization investment",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-INV-001",
+    "kpiName": "Spectrum acquisition economics",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-INV-001",
+    "kpiName": "Fiber/broadband expansion",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-RSK-001",
+    "kpiName": "Aggregate Risk Exposure Value",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-RSK-001",
+    "kpiName": "Number of High-Severity Risks",
+    "kpiRole": "Primary",
+    "requirement": "Required",
+    "sourceLibrary": "KPI Library"
+  },
+  {
+    "playbookId": "IPL-TEL-RSK-001",
+    "kpiName": "Regulatory pricing intervention",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-RSK-001",
+    "kpiName": "Spectrum/license renewal risk",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-RSK-001",
+    "kpiName": "Cybersecurity/network resilience",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  },
+  {
+    "playbookId": "IPL-TEL-RSK-001",
+    "kpiName": "Intense price competition",
+    "kpiRole": "Industry-Specific",
+    "requirement": "Required",
+    "sourceLibrary": "Industry Playbook Library"
+  }
+]

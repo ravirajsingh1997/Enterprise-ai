@@ -1,0 +1,1922 @@
+[
+  {
+    "Rule ID": "BMR-MFG-PROF-001",
+    "Benchmark ID": "BMK-MFG-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-PROF-002",
+    "Benchmark ID": "BMK-MFG-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-GRW-001",
+    "Benchmark ID": "BMK-MFG-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Revenue Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-GRW-002",
+    "Benchmark ID": "BMK-MFG-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Revenue Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-FIN-001",
+    "Benchmark ID": "BMK-MFG-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Cash Conversion Cycle; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-FIN-002",
+    "Benchmark ID": "BMK-MFG-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Cash Conversion Cycle; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-OPS-001",
+    "Benchmark ID": "BMK-MFG-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Throughput; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-OPS-002",
+    "Benchmark ID": "BMK-MFG-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Throughput; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-SC-001",
+    "Benchmark ID": "BMK-MFG-SC-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Supplier OTIF; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-SC-002",
+    "Benchmark ID": "BMK-MFG-SC-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Supplier OTIF; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-CUS-001",
+    "Benchmark ID": "BMK-MFG-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Customer Revenue; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-CUS-002",
+    "Benchmark ID": "BMK-MFG-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Customer Revenue; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-INV-001",
+    "Benchmark ID": "BMK-MFG-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for ROIC; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-INV-002",
+    "Benchmark ID": "BMK-MFG-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for ROIC; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-ENTRSK-001",
+    "Benchmark ID": "BMK-MFG-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Risk Exposure; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-MFG-ENTRSK-002",
+    "Benchmark ID": "BMK-MFG-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Risk Exposure; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-PROF-001",
+    "Benchmark ID": "BMK-RET-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-PROF-002",
+    "Benchmark ID": "BMK-RET-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-GRW-001",
+    "Benchmark ID": "BMK-RET-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Same-Store Sales Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-GRW-002",
+    "Benchmark ID": "BMK-RET-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Same-Store Sales Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-FIN-001",
+    "Benchmark ID": "BMK-RET-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Cash Conversion Cycle; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-FIN-002",
+    "Benchmark ID": "BMK-RET-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Cash Conversion Cycle; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-OPS-001",
+    "Benchmark ID": "BMK-RET-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Sales per Square Foot; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-OPS-002",
+    "Benchmark ID": "BMK-RET-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Sales per Square Foot; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-INR-001",
+    "Benchmark ID": "BMK-RET-INR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aged Inventory %; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-INR-002",
+    "Benchmark ID": "BMK-RET-INR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aged Inventory %; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-CUS-001",
+    "Benchmark ID": "BMK-RET-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Conversion Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-CUS-002",
+    "Benchmark ID": "BMK-RET-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Conversion Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-INV-001",
+    "Benchmark ID": "BMK-RET-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for New Store Payback Period; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-INV-002",
+    "Benchmark ID": "BMK-RET-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for New Store Payback Period; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-ENTRSK-001",
+    "Benchmark ID": "BMK-RET-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-RET-ENTRSK-002",
+    "Benchmark ID": "BMK-RET-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-PROF-001",
+    "Benchmark ID": "BMK-PHM-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-PROF-002",
+    "Benchmark ID": "BMK-PHM-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-GRW-001",
+    "Benchmark ID": "BMK-PHM-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Revenue Growth by Product; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-GRW-002",
+    "Benchmark ID": "BMK-PHM-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Revenue Growth by Product; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-FIN-001",
+    "Benchmark ID": "BMK-PHM-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for R&D Capitalization Ratio; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-FIN-002",
+    "Benchmark ID": "BMK-PHM-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for R&D Capitalization Ratio; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-OPS-001",
+    "Benchmark ID": "BMK-PHM-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Pipeline Value by Phase; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-OPS-002",
+    "Benchmark ID": "BMK-PHM-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Pipeline Value by Phase; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-REG-001",
+    "Benchmark ID": "BMK-PHM-REG-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Regulatory Approval Timeline Variance; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-REG-002",
+    "Benchmark ID": "BMK-PHM-REG-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Regulatory Approval Timeline Variance; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-CUS-001",
+    "Benchmark ID": "BMK-PHM-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Prescriber Adoption Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-CUS-002",
+    "Benchmark ID": "BMK-PHM-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Prescriber Adoption Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-INV-001",
+    "Benchmark ID": "BMK-PHM-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for R&D Portfolio ROI; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-INV-002",
+    "Benchmark ID": "BMK-PHM-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for R&D Portfolio ROI; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-ENTRSK-001",
+    "Benchmark ID": "BMK-PHM-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-PHM-ENTRSK-002",
+    "Benchmark ID": "BMK-PHM-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-PROF-001",
+    "Benchmark ID": "BMK-HLC-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-PROF-002",
+    "Benchmark ID": "BMK-HLC-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-GRW-001",
+    "Benchmark ID": "BMK-HLC-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Patient Volume Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-GRW-002",
+    "Benchmark ID": "BMK-HLC-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Patient Volume Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-FIN-001",
+    "Benchmark ID": "BMK-HLC-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Days in Accounts Receivable; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-FIN-002",
+    "Benchmark ID": "BMK-HLC-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Days in Accounts Receivable; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-OPS-001",
+    "Benchmark ID": "BMK-HLC-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Bed Occupancy Rate; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-OPS-002",
+    "Benchmark ID": "BMK-HLC-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Bed Occupancy Rate; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-QUA-001",
+    "Benchmark ID": "BMK-HLC-QUA-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Readmission Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-QUA-002",
+    "Benchmark ID": "BMK-HLC-QUA-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Readmission Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-CUS-001",
+    "Benchmark ID": "BMK-HLC-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Patient Satisfaction Score; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-CUS-002",
+    "Benchmark ID": "BMK-HLC-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Patient Satisfaction Score; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-INV-001",
+    "Benchmark ID": "BMK-HLC-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Capital Equipment ROI; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-INV-002",
+    "Benchmark ID": "BMK-HLC-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Capital Equipment ROI; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-ENTRSK-001",
+    "Benchmark ID": "BMK-HLC-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-HLC-ENTRSK-002",
+    "Benchmark ID": "BMK-HLC-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-PROF-001",
+    "Benchmark ID": "BMK-SAS-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-PROF-002",
+    "Benchmark ID": "BMK-SAS-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-GRW-001",
+    "Benchmark ID": "BMK-SAS-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for ARR Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-GRW-002",
+    "Benchmark ID": "BMK-SAS-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for ARR Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-FIN-001",
+    "Benchmark ID": "BMK-SAS-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Cash Runway; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-FIN-002",
+    "Benchmark ID": "BMK-SAS-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Cash Runway; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-OPS-001",
+    "Benchmark ID": "BMK-SAS-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Net Revenue Retention; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-OPS-002",
+    "Benchmark ID": "BMK-SAS-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Net Revenue Retention; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-PLR-001",
+    "Benchmark ID": "BMK-SAS-PLR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Top-10 Customer Revenue Concentration; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-PLR-002",
+    "Benchmark ID": "BMK-SAS-PLR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Top-10 Customer Revenue Concentration; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-CUS-001",
+    "Benchmark ID": "BMK-SAS-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Net Revenue Retention; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-CUS-002",
+    "Benchmark ID": "BMK-SAS-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Net Revenue Retention; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-INV-001",
+    "Benchmark ID": "BMK-SAS-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for CAC Payback Period; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-INV-002",
+    "Benchmark ID": "BMK-SAS-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for CAC Payback Period; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-ENTRSK-001",
+    "Benchmark ID": "BMK-SAS-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-SAS-ENTRSK-002",
+    "Benchmark ID": "BMK-SAS-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-PROF-001",
+    "Benchmark ID": "BMK-BNK-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Net Interest Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-PROF-002",
+    "Benchmark ID": "BMK-BNK-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Net Interest Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-GRW-001",
+    "Benchmark ID": "BMK-BNK-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Loan Book Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-GRW-002",
+    "Benchmark ID": "BMK-BNK-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Loan Book Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-FIN-001",
+    "Benchmark ID": "BMK-BNK-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Capital Adequacy Ratio; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-FIN-002",
+    "Benchmark ID": "BMK-BNK-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Capital Adequacy Ratio; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-OPS-001",
+    "Benchmark ID": "BMK-BNK-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Net Interest Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-OPS-002",
+    "Benchmark ID": "BMK-BNK-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Net Interest Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-CAR-001",
+    "Benchmark ID": "BMK-BNK-CAR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Capital Adequacy Ratio; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-CAR-002",
+    "Benchmark ID": "BMK-BNK-CAR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Capital Adequacy Ratio; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-CUS-001",
+    "Benchmark ID": "BMK-BNK-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Customer Attrition Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-CUS-002",
+    "Benchmark ID": "BMK-BNK-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Customer Attrition Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-INV-001",
+    "Benchmark ID": "BMK-BNK-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Return on Risk-Weighted Assets; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-INV-002",
+    "Benchmark ID": "BMK-BNK-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Return on Risk-Weighted Assets; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-ENTRSK-001",
+    "Benchmark ID": "BMK-BNK-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-BNK-ENTRSK-002",
+    "Benchmark ID": "BMK-BNK-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-PROF-001",
+    "Benchmark ID": "BMK-INS-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Underwriting Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-PROF-002",
+    "Benchmark ID": "BMK-INS-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Underwriting Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-GRW-001",
+    "Benchmark ID": "BMK-INS-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Gross Written Premium Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-GRW-002",
+    "Benchmark ID": "BMK-INS-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Gross Written Premium Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-FIN-001",
+    "Benchmark ID": "BMK-INS-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Solvency Ratio; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-FIN-002",
+    "Benchmark ID": "BMK-INS-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Solvency Ratio; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-OPS-001",
+    "Benchmark ID": "BMK-INS-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Loss Ratio; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-OPS-002",
+    "Benchmark ID": "BMK-INS-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Loss Ratio; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-CLR-001",
+    "Benchmark ID": "BMK-INS-CLR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Reserve Adequacy Ratio; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-CLR-002",
+    "Benchmark ID": "BMK-INS-CLR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Reserve Adequacy Ratio; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-CUS-001",
+    "Benchmark ID": "BMK-INS-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Policyholder Retention Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-CUS-002",
+    "Benchmark ID": "BMK-INS-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Policyholder Retention Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-INV-001",
+    "Benchmark ID": "BMK-INS-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Return on Embedded Value; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-INV-002",
+    "Benchmark ID": "BMK-INS-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Return on Embedded Value; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-ENTRSK-001",
+    "Benchmark ID": "BMK-INS-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-INS-ENTRSK-002",
+    "Benchmark ID": "BMK-INS-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-PROF-001",
+    "Benchmark ID": "BMK-ENU-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-PROF-002",
+    "Benchmark ID": "BMK-ENU-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-GRW-001",
+    "Benchmark ID": "BMK-ENU-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Load Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-GRW-002",
+    "Benchmark ID": "BMK-ENU-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Load Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-FIN-001",
+    "Benchmark ID": "BMK-ENU-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Capex-to-Revenue Ratio; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-FIN-002",
+    "Benchmark ID": "BMK-ENU-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Capex-to-Revenue Ratio; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-OPS-001",
+    "Benchmark ID": "BMK-ENU-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Asset Availability Rate; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-OPS-002",
+    "Benchmark ID": "BMK-ENU-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Asset Availability Rate; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-ESG-001",
+    "Benchmark ID": "BMK-ENU-ESG-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Regulatory Rate Case Outcome Variance; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-ESG-002",
+    "Benchmark ID": "BMK-ENU-ESG-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Regulatory Rate Case Outcome Variance; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-CUS-001",
+    "Benchmark ID": "BMK-ENU-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Customer Outage Minutes; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-CUS-002",
+    "Benchmark ID": "BMK-ENU-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Customer Outage Minutes; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-INV-001",
+    "Benchmark ID": "BMK-ENU-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Capex ROI; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-INV-002",
+    "Benchmark ID": "BMK-ENU-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Capex ROI; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-ENTRSK-001",
+    "Benchmark ID": "BMK-ENU-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-ENU-ENTRSK-002",
+    "Benchmark ID": "BMK-ENU-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-PROF-001",
+    "Benchmark ID": "BMK-CNE-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-PROF-002",
+    "Benchmark ID": "BMK-CNE-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-GRW-001",
+    "Benchmark ID": "BMK-CNE-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Backlog Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-GRW-002",
+    "Benchmark ID": "BMK-CNE-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Backlog Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-FIN-001",
+    "Benchmark ID": "BMK-CNE-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Days Sales Outstanding (Progress Billing); treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-FIN-002",
+    "Benchmark ID": "BMK-CNE-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Days Sales Outstanding (Progress Billing); investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-OPS-001",
+    "Benchmark ID": "BMK-CNE-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Project Margin Variance (Budget vs. Actual); investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-OPS-002",
+    "Benchmark ID": "BMK-CNE-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Project Margin Variance (Budget vs. Actual); treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-CER-001",
+    "Benchmark ID": "BMK-CNE-CER-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Liquidated Damages Exposure; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-CER-002",
+    "Benchmark ID": "BMK-CNE-CER-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Liquidated Damages Exposure; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-CUS-001",
+    "Benchmark ID": "BMK-CNE-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for On-Time Delivery Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-CUS-002",
+    "Benchmark ID": "BMK-CNE-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for On-Time Delivery Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-INV-001",
+    "Benchmark ID": "BMK-CNE-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Equipment Fleet ROI; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-INV-002",
+    "Benchmark ID": "BMK-CNE-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Equipment Fleet ROI; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-ENTRSK-001",
+    "Benchmark ID": "BMK-CNE-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-CNE-ENTRSK-002",
+    "Benchmark ID": "BMK-CNE-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-PROF-001",
+    "Benchmark ID": "BMK-FMC-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-PROF-002",
+    "Benchmark ID": "BMK-FMC-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-GRW-001",
+    "Benchmark ID": "BMK-FMC-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Volume Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-GRW-002",
+    "Benchmark ID": "BMK-FMC-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Volume Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-FIN-001",
+    "Benchmark ID": "BMK-FMC-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Cash Conversion Cycle; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-FIN-002",
+    "Benchmark ID": "BMK-FMC-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Cash Conversion Cycle; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-OPS-001",
+    "Benchmark ID": "BMK-FMC-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Market Share by Channel; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-OPS-002",
+    "Benchmark ID": "BMK-FMC-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Market Share by Channel; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-SCR-001",
+    "Benchmark ID": "BMK-FMC-SCR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Commodity Hedge Coverage (%); investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-SCR-002",
+    "Benchmark ID": "BMK-FMC-SCR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Commodity Hedge Coverage (%); treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-CUS-001",
+    "Benchmark ID": "BMK-FMC-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Distribution/ACV (%); investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-CUS-002",
+    "Benchmark ID": "BMK-FMC-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Distribution/ACV (%); treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-INV-001",
+    "Benchmark ID": "BMK-FMC-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for New Product Launch ROI; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-INV-002",
+    "Benchmark ID": "BMK-FMC-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for New Product Launch ROI; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-ENTRSK-001",
+    "Benchmark ID": "BMK-FMC-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-FMC-ENTRSK-002",
+    "Benchmark ID": "BMK-FMC-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-PROF-001",
+    "Benchmark ID": "BMK-LOG-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-PROF-002",
+    "Benchmark ID": "BMK-LOG-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-GRW-001",
+    "Benchmark ID": "BMK-LOG-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Volume Growth (Shipments/Tonnage); investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-GRW-002",
+    "Benchmark ID": "BMK-LOG-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Volume Growth (Shipments/Tonnage); treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-FIN-001",
+    "Benchmark ID": "BMK-LOG-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Days Sales Outstanding; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-FIN-002",
+    "Benchmark ID": "BMK-LOG-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Days Sales Outstanding; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-OPS-001",
+    "Benchmark ID": "BMK-LOG-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Fleet Utilization Rate; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-OPS-002",
+    "Benchmark ID": "BMK-LOG-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Fleet Utilization Rate; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-CDR-001",
+    "Benchmark ID": "BMK-LOG-CDR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for On-Time Delivery Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-CDR-002",
+    "Benchmark ID": "BMK-LOG-CDR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for On-Time Delivery Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-CUS-001",
+    "Benchmark ID": "BMK-LOG-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for On-Time Delivery Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-CUS-002",
+    "Benchmark ID": "BMK-LOG-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for On-Time Delivery Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-INV-001",
+    "Benchmark ID": "BMK-LOG-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Fleet Investment ROI; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-INV-002",
+    "Benchmark ID": "BMK-LOG-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Fleet Investment ROI; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-ENTRSK-001",
+    "Benchmark ID": "BMK-LOG-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-LOG-ENTRSK-002",
+    "Benchmark ID": "BMK-LOG-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-PROF-001",
+    "Benchmark ID": "BMK-TEL-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for EBITDA Margin; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-PROF-002",
+    "Benchmark ID": "BMK-TEL-PROF-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for EBITDA Margin; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-GRW-001",
+    "Benchmark ID": "BMK-TEL-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Subscriber Growth; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-GRW-002",
+    "Benchmark ID": "BMK-TEL-GRW-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Subscriber Growth; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-FIN-001",
+    "Benchmark ID": "BMK-TEL-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Capex-to-Revenue Ratio; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-FIN-002",
+    "Benchmark ID": "BMK-TEL-FIN-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Capex-to-Revenue Ratio; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-OPS-001",
+    "Benchmark ID": "BMK-TEL-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Network Availability/Uptime; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-OPS-002",
+    "Benchmark ID": "BMK-TEL-OPS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Network Availability/Uptime; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-CRR-001",
+    "Benchmark ID": "BMK-TEL-CRR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Churn Rate by Segment; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-CRR-002",
+    "Benchmark ID": "BMK-TEL-CRR-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Churn Rate by Segment; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-CUS-001",
+    "Benchmark ID": "BMK-TEL-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Churn Rate; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-CUS-002",
+    "Benchmark ID": "BMK-TEL-CUS-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Churn Rate; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-INV-001",
+    "Benchmark ID": "BMK-TEL-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable low-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is below the applicable low-performance threshold for Network Capex ROI; investigate root cause",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-INV-002",
+    "Benchmark ID": "BMK-TEL-INV-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable good-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance exceeds the good-performance band for Network Capex ROI; treat as a strength",
+    "Priority": "Medium",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-ENTRSK-001",
+    "Benchmark ID": "BMK-TEL-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is above the applicable low-performance threshold",
+    "Classification": "Strong / Best-in-Class",
+    "Business Interpretation": "Performance is better than the low-threshold band for Aggregate Risk Exposure Value; treat as a strength",
+    "Priority": "High",
+    "Active": "Yes"
+  },
+  {
+    "Rule ID": "BMR-TEL-ENTRSK-002",
+    "Benchmark ID": "BMK-TEL-ENTRSK-001",
+    "Rule Type": "Performance Classification",
+    "Condition": "Actual value is below the applicable good-performance threshold",
+    "Classification": "Critical / Weak",
+    "Business Interpretation": "Performance is worse than the good-performance band for Aggregate Risk Exposure Value; investigate root cause",
+    "Priority": "High",
+    "Active": "Yes"
+  }
+]
